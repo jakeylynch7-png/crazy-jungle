@@ -1,0 +1,13 @@
+# Render Blueprint: one small web service that serves the game and runs multiplayer.
+services:
+  - type: web
+    name: crazy-jungle
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /healthz
+    numInstances: 1 # players only meet when they are on the same instance
+    envVars:
+      - key: OWNER_KEY
+        generateValue: true

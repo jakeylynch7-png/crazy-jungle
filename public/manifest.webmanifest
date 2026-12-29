@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "Crazy jungle",
+  "short_name": "Crazy jungle",
+  "description": "Be a gorilla or a monkey: climb, jump and battle with friends in VR.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#0f3f47",
+  "theme_color": "#0f3f47",
+  "categories": ["games"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
