@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.crazyjungle.game",
+    "sha256_cert_fingerprints": ["1F:8A:19:D8:B8:1F:95:D0:42:DF:3B:BA:99:45:85:10:6B:58:FD:EE:10:08:68:8B:FC:A5:50:18:88:5A:5F:AA"]
+  }
+}]
